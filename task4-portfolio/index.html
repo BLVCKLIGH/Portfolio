@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Name - Web Developer Portfolio</title>
+<meta name="description" content="Portfolio of Your Name, IT student and web developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header class="nav"><a class="logo" href="#home">YN.</a><button class="icon-btn" id="menuBtn" aria-label="Toggle menu">Menu</button>
+<nav id="nav"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+<button class="icon-btn" id="theme" aria-label="Switch colour theme">Dark mode</button></header>
+<main>
+<section class="hero" id="home"><div><span class="role">BSc Honours IT student | Web Developer</span><h1>Hi, I'm [Your Name].</h1>
+<p>[Write 2 sentences about who you are, what you build and what you want to do next. Keep it specific.]</p>
+<div class="cta"><a class="btn" href="#projects">View my projects</a><a class="btn ghost" href="assets/resume.pdf" download>Download resume</a><a class="btn ghost" href="#contact">Contact me</a></div></div>
+<div class="avatar" aria-hidden="true">YN</div></section>
+
+<section class="alt" id="about"><h2>About me</h2><div class="two"><div><p>[Personal introduction: where you are from, what you study and what drives you.]</p><br><p><b>Career goals:</b> [e.g. become a full-stack developer working on secure web applications.]</p></div>
+<div><p><b>Education:</b> BSc Honours in Information Technology, Richfield Graduate Institute of Technology</p><br><p><b>Interests:</b> [web development, cybersecurity, UI design]</p>
+<div class="tags"><span>Problem solving</span><span>Teamwork</span><span>Fast learner</span><span>Attention to detail</span></div></div></div></section>
+
+<section id="skills"><h2>Skills</h2><div class="two"><div class="skills" id="skillList"></div>
+<div><p style="color:var(--muted)">Adjust the percentages in <code>js/main.js</code> to honestly reflect your level. Add or remove skills as you grow.</p><div class="tags" id="skillTags"></div></div></div></section>
+
+<section class="alt" id="projects"><h2>Projects</h2><div class="grid" id="projGrid"></div></section>
+
+<section id="experience"><h2>Education and experience</h2><div class="timeline" id="timeline"></div></section>
+
+<section class="alt" id="resume"><h2>Resume</h2><p style="margin-bottom:1rem;color:var(--muted)">Put your resume at <code>assets/resume.pdf</code> so these buttons work.</p>
+<div class="cta"><a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener">View resume</a><a class="btn ghost" href="assets/resume.pdf" download>Download PDF</a></div></section>
+
+<section id="contact"><h2>Contact</h2><div class="two"><form id="contactForm" novalidate>
+<div class="f"><label for="cn">Name</label><input id="cn" autocomplete="name"><div class="err" data-e="cn"></div></div>
+<div class="f"><label for="ce">Email</label><input id="ce" type="email" autocomplete="email"><div class="err" data-e="ce"></div></div>
+<div class="f"><label for="cs">Subject</label><input id="cs"><div class="err" data-e="cs"></div></div>
+<div class="f"><label for="cm">Message</label><textarea id="cm" rows="5"></textarea><div class="err" data-e="cm"></div></div>
+<button class="btn" type="submit">Send message</button><p class="ok" id="sent" role="status"></p></form>
+<div class="contact-info"><p><b>Email:</b> you@example.com</p><p><b>Phone:</b> +27 00 000 0000 (optional)</p><p><b>Location:</b> Johannesburg, South Africa</p>
+<div class="tags"><span><a href="https://github.com/">GitHub</a></span><span><a href="https://linkedin.com/">LinkedIn</a></span><span><a href="#">Twitter / X</a></span></div></div></div></section>
+</main>
+<footer><span>&copy; <span id="yr"></span> [Your Name]. Built with HTML, CSS and JavaScript.</span><nav><a href="#home">Top</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></footer>
+<script src="js/main.js"></script></body></html>
