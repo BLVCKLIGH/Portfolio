@@ -9,7 +9,8 @@
 <meta property="og:title" content="Mulalo Netshisaulu | Junior Software Developer">
 <meta property="og:description" content="Web, C# and Azure. Five live projects, BSc Honours in IT, AWS Academy Graduate.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%233d5afe'/%3E%3Ctext x='50' y='66' font-size='52' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3ENM%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -34,8 +35,22 @@
 <main id="main">
 <!-- HERO -->
 <section class="hero" id="home">
+  <div class="hero-bg" id="heroBg" aria-hidden="true">
+    <figure class="slide on"><img src="assets/hero/g01.jpg" fetchpriority="high" alt="" decoding="async" style="object-position:64% 0%"></figure>
+    <figure class="slide"><img data-src="assets/hero/g02.jpg" alt="" decoding="async" style="object-position:43% 0%"></figure>
+    <figure class="slide"><img data-src="assets/hero/g03.jpg" alt="" decoding="async" style="object-position:61% 25%"></figure>
+    <figure class="slide"><img data-src="assets/hero/g04.jpg" alt="" decoding="async" style="object-position:61% 8%"></figure>
+    <figure class="slide"><img data-src="assets/hero/g05.jpg" alt="" decoding="async" style="object-position:66% 0%"></figure>
+    <figure class="slide"><img data-src="assets/hero/g06.jpg" alt="" decoding="async" style="object-position:68% 0%"></figure>
+    <figure class="slide"><img data-src="assets/hero/g07.jpg" alt="" decoding="async" style="object-position:50% 35%"></figure>
+    <figure class="slide"><img data-src="assets/hero/g08.jpg" alt="" decoding="async" style="object-position:61% 0%"></figure>
+    <figure class="slide"><img data-src="assets/hero/g09.jpg" alt="" decoding="async" style="object-position:73% 3%"></figure>
+    <figure class="slide"><img data-src="assets/hero/g10.jpg" alt="" decoding="async" style="object-position:95% 0%"></figure>
+  </div>
   <div class="wrap hero-in">
     <div class="hero-text">
+      <div class="who"><span class="avatar sm"><img src="assets/profile.jpg" alt="" width="640" height="640" onerror="this.remove()"><span>NM</span></span>
+        <div><b>Npfunzelufuno Mulalo Mutapeli Netshisaulu</b><small>Junior Software Developer | Web, C# and Azure</small></div></div>
       <p class="chip"><i class="dot"></i> Web Development Intern at SQROCK IT Solution &middot; Available immediately</p>
       <h1>Hi, I'm <em>Mulalo</em>.<br>I build web apps that ship.</h1>
       <p class="lead">Junior Software Developer in Pretoria with 12 months of full-time experience building CMS modules and responsive websites. I've designed, built and deployed five websites, including a live e-commerce store, and I'm growing into cloud and DevOps.</p>
@@ -50,21 +65,10 @@
         <li><b>AWS</b> Academy Graduate</li>
       </ul>
     </div>
-    <div class="hero-card" aria-label="Quick profile">
-      <div class="avatar" id="avatar"><img src="assets/profile.jpg" alt="Portrait of Mulalo Netshisaulu" onerror="this.remove()"><span>NM</span></div>
-      <h2>Npfunzelufuno Mulalo Mutapeli Netshisaulu</h2>
-      <p class="muted">Junior Software Developer | Web, C# and Azure</p>
-      <dl class="mini">
-        <div><dt>Location</dt><dd>Pretoria, South Africa</dd></div>
-        <div><dt>Education</dt><dd>BSc (Honours) in IT</dd></div>
-        <div><dt>Now</dt><dd>Web Dev Intern, SQROCK</dd></div>
-        <div><dt>Studying</dt><dd>MBA (2027), DevOps with Multi Cloud</dd></div>
-      </dl>
-      <div class="social">
-        <a href="https://github.com/BLVCKLIGH" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://linkedin.com/in/npfunzelufuno-mulalo-netshisaulu-510329350" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
+  </div>
+  <div class="hero-ctrl">
+    <button type="button" id="ssBtn" aria-label="Pause background slideshow" aria-pressed="false"><span class="i-pause" aria-hidden="true">&#10074;&#10074;</span><span class="i-play" aria-hidden="true">&#9654;</span></button>
+    <div class="dots" id="ssDots" role="group" aria-label="Background photos"></div>
   </div>
 </section>
 
@@ -78,8 +82,7 @@
         <p>I'm a motivated Junior Software Developer based in Pretoria. My background covers responsive web development, custom CMS module development, debugging, QA compliance, databases and collaborative software engineering. I enjoy solving technical problems, learning new technologies and turning requirements into practical software.</p>
         <p>After a 12-month Full Stack Developer programme at Heybassh, I joined SQROCK IT Solution as a Web Development Intern, where I deliver every project through GitHub with a live hosted version.</p>
         <p><b>Next goal:</b> a junior developer role where I can keep growing across web, C# and cloud, with DevOps and multi-cloud training under way.</p>
-      </div>
-      <div class="approach">
+      <div class="approach" style="margin-top:1.4rem">
         <h3>How I work</h3>
         <ul>
           <li><b>Requirements first.</b> Understand what the software must do before building it.</li>
@@ -89,6 +92,24 @@
           <li><b>Collaborative.</b> Designers, senior developers and stakeholders.</li>
         </ul>
       </div>
+      </div>
+      <div class="about-side">
+    <div class="hero-card tilt" aria-label="Quick profile">
+    <div class="avatar" id="avatar"><img src="assets/profile.jpg" alt="Portrait of Mulalo Netshisaulu" width="640" height="640" onerror="this.remove()"><span>NM</span></div>
+    <h2>Npfunzelufuno Mulalo Mutapeli Netshisaulu</h2>
+    <p class="muted">Junior Software Developer | Web, C# and Azure</p>
+    <dl class="mini">
+      <div><dt>Location</dt><dd>Pretoria, South Africa</dd></div>
+      <div><dt>Education</dt><dd>BSc (Honours) in IT</dd></div>
+      <div><dt>Now</dt><dd>Web Dev Intern, SQROCK</dd></div>
+      <div><dt>Studying</dt><dd>MBA (2027), DevOps with Multi Cloud</dd></div>
+    </dl>
+    <div class="social">
+      <a href="https://github.com/BLVCKLIGH" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/npfunzelufuno-mulalo-netshisaulu-510329350" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+      </div>
     </div>
   </div>
 </section>
@@ -96,8 +117,14 @@
 <!-- SKILLS -->
 <section id="skills" class="sec alt">
   <div class="wrap">
-    <p class="eyebrow">Skills</p>
-    <h2>Tools I work with</h2>
+    <div class="skills-head">
+      <div><p class="eyebrow">Skills</p>
+      <h2>Tools I work with</h2>
+      <p class="sub">Drag the cube to spin it.</p></div>
+      <div class="scene" id="scene" aria-hidden="true"><div class="cube" id="cube">
+        <div class="face" style="--c:#e34c26">HTML</div><div class="face" style="--c:#2965f1">CSS</div><div class="face" style="--c:#f0b400;color:#1a1a1a">JS</div>
+        <div class="face" style="--c:#7a3fb3">C#</div><div class="face" style="--c:#0078d4">Azure</div><div class="face" style="--c:#f05032">Git</div></div></div>
+    </div>
     <div class="skills">
       <article class="card"><h3>Languages</h3><ul class="tags"><li>JavaScript</li><li>C#</li><li>Java</li><li>PHP</li><li>C++</li><li>Visual Basic</li><li>SQL</li></ul></article>
       <article class="card"><h3>Web</h3><ul class="tags"><li>HTML5</li><li>CSS3</li><li>CSS Grid</li><li>Responsive design</li><li>E-commerce</li><li>HubSpot CMS</li><li>HubL</li></ul></article>
@@ -117,7 +144,7 @@
     <p class="sub">Every project below is hosted live with its code on GitHub.</p>
     <div class="projects">
 
-      <article class="proj">
+      <article class="proj tilt">
         <div class="thumb t1"><span class="emo" aria-hidden="true">&#129657;</span><img src="assets/projects/blacklight.jpg" alt="Blacklight Factory and Hardware website screenshot" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="badge">Live e-commerce store</span>
           <h3>Blacklight Factory and Hardware</h3>
@@ -126,7 +153,7 @@
           <div class="links"><a class="btn sm" href="https://blacklight.org.za/" target="_blank" rel="noopener">Live site</a><a class="btn sm ghost" href="https://github.com/BLVCKLIGH/Blvcklight" target="_blank" rel="noopener">GitHub</a></div></div>
       </article>
 
-      <article class="proj">
+      <article class="proj tilt">
         <div class="thumb t2"><span class="emo" aria-hidden="true">&#127828;</span><img src="assets/projects/fork-and-dash.jpg" alt="Fork and Dash food delivery screenshot" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="badge">Azure Static Web Apps</span>
           <h3>Fork &amp; Dash, Food Delivery</h3>
@@ -135,7 +162,7 @@
           <div class="links"><a class="btn sm" href="https://ashy-meadow-0ad66da10.3.azurestaticapps.net/" target="_blank" rel="noopener">Live demo</a><a class="btn sm ghost" href="https://github.com/BLVCKLIGH/Food-delivery" target="_blank" rel="noopener">GitHub</a></div></div>
       </article>
 
-      <article class="proj">
+      <article class="proj tilt">
         <div class="thumb t3"><span class="emo" aria-hidden="true">&#128221;</span><img src="assets/projects/bubblesheet.jpg" alt="Bubblesheet online exam screenshot" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="badge">Azure Static Web Apps</span>
           <h3>Bubblesheet, Online Examination System</h3>
@@ -144,7 +171,7 @@
           <div class="links"><a class="btn sm" href="https://jolly-forest-039097810.3.azurestaticapps.net/" target="_blank" rel="noopener">Live demo</a><a class="btn sm ghost" href="https://github.com/BLVCKLIGH/bubblesheet-exam" target="_blank" rel="noopener">GitHub</a></div></div>
       </article>
 
-      <article class="proj">
+      <article class="proj tilt">
         <div class="thumb t4"><span class="emo" aria-hidden="true">&#128663;</span><img src="assets/projects/laneway.jpg" alt="Laneway Car Hire screenshot" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="badge">Azure Static Web Apps</span>
           <h3>Laneway Car Hire</h3>
@@ -153,7 +180,7 @@
           <div class="links"><a class="btn sm" href="https://polite-river-0a1c4ed10.6.azurestaticapps.net/" target="_blank" rel="noopener">Live demo</a><a class="btn sm ghost" href="https://github.com/BLVCKLIGH/laneway-car-rental" target="_blank" rel="noopener">GitHub</a></div></div>
       </article>
 
-      <article class="proj">
+      <article class="proj tilt">
         <div class="thumb t5"><span class="emo" aria-hidden="true">&#127903;</span><img src="assets/projects/turnstile.jpg" alt="Turnstile event ticketing screenshot" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="badge">Azure Static Web Apps</span>
           <h3>Turnstile, Event Ticketing</h3>
@@ -162,7 +189,7 @@
           <div class="links"><a class="btn sm" href="https://nice-desert-04a8edb10.3.azurestaticapps.net/" target="_blank" rel="noopener">Live demo</a><a class="btn sm ghost" href="https://github.com/BLVCKLIGH/turnstile-events" target="_blank" rel="noopener">GitHub</a></div></div>
       </article>
 
-      <article class="proj">
+      <article class="proj tilt">
         <div class="thumb t6"><span class="emo" aria-hidden="true">&#9749;</span><img src="assets/projects/jacaranda.jpg" alt="Jacaranda Cafe website screenshot" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="badge">Azure Static Web Apps</span>
           <h3>Jacaranda Caf&eacute;</h3>
@@ -171,13 +198,6 @@
           <div class="links"><a class="btn sm" href="https://ashy-beach-0674cf010.8.azurestaticapps.net/" target="_blank" rel="noopener">Live demo</a><a class="btn sm ghost" href="https://github.com/BLVCKLIGH/jacaranda-cafe" target="_blank" rel="noopener">GitHub</a></div></div>
       </article>
 
-      <article class="proj">
-        <div class="thumb t7"><span class="emo" aria-hidden="true">&#129513;</span><img src="assets/projects/puzzle-solver.jpg" alt="Visual Puzzle Solver screenshot" loading="lazy" onerror="this.remove()"></div>
-        <div class="body"><span class="badge">Desktop app</span>
-          <h3>Visual Puzzle Solver</h3>
-          <p>Python/Tkinter app that models a grid puzzle, searches candidate programs by block cost, re-runs each one to verify it, then animates the verified solution. Uses state-based simulation (position, direction, level, switched lights) and nested repeat structures.</p>
-          <ul class="tags sm"><li>Python</li><li>Tkinter</li><li>Search algorithms</li></ul></div>
-      </article>
 
     </div>
   </div>
@@ -232,11 +252,11 @@
       <div>
         <h3 class="mini-h">Certificates <small>(ID and student numbers hidden)</small></h3>
         <div class="certs">
-          <button class="cert" data-full="assets/certs/bsc-honours-information-technology.jpg" data-cap="BSc Honours in Information Technology, Richfield">
+          <button class="cert tilt" data-full="assets/certs/bsc-honours-information-technology.jpg" data-cap="BSc Honours in Information Technology, Richfield">
             <img src="assets/certs/bsc-honours-information-technology.jpg" alt="BSc Honours in Information Technology certificate" loading="lazy"><span>BSc Honours (IT)</span></button>
-          <button class="cert" data-full="assets/certs/bsc-information-technology.jpg" data-cap="BSc in Information Technology, Richfield">
+          <button class="cert tilt" data-full="assets/certs/bsc-information-technology.jpg" data-cap="BSc in Information Technology, Richfield">
             <img src="assets/certs/bsc-information-technology.jpg" alt="BSc in Information Technology certificate" loading="lazy"><span>BSc (IT)</span></button>
-          <button class="cert" data-full="assets/certs/matric-subject-statement.jpg" data-cap="Grade 12 subject statement (2019)">
+          <button class="cert tilt" data-full="assets/certs/matric-subject-statement.jpg" data-cap="Grade 12 subject statement (2019)">
             <img src="assets/certs/matric-subject-statement.jpg" alt="Grade 12 subject statement" loading="lazy"><span>Grade 12</span></button>
         </div>
         <p class="note">Tap a certificate to enlarge it.</p>
