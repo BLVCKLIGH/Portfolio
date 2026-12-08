@@ -1,40 +1,307 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Your Name - Web Developer Portfolio</title>
-<meta name="description" content="Portfolio of Your Name, IT student and web developer.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css"></head><body>
-<header class="nav"><a class="logo" href="#home">YN.</a><button class="icon-btn" id="menuBtn" aria-label="Toggle menu">Menu</button>
-<nav id="nav"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
-<button class="icon-btn" id="theme" aria-label="Switch colour theme">Dark mode</button></header>
-<main>
-<section class="hero" id="home"><div><span class="role">BSc Honours IT student | Web Developer</span><h1>Hi, I'm [Your Name].</h1>
-<p>[Write 2 sentences about who you are, what you build and what you want to do next. Keep it specific.]</p>
-<div class="cta"><a class="btn" href="#projects">View my projects</a><a class="btn ghost" href="assets/resume.pdf" download>Download resume</a><a class="btn ghost" href="#contact">Contact me</a></div></div>
-<div class="avatar" aria-hidden="true">YN</div></section>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Npfunzelufuno Mulalo Netshisaulu | Junior Software Developer Portfolio</title>
+<meta name="description" content="Portfolio of Npfunzelufuno Mulalo Netshisaulu, a Junior Software Developer in Pretoria, South Africa. Web, C# and Azure. BSc Honours in IT, AWS Academy Graduate, five live projects.">
+<meta name="theme-color" content="#3d5afe">
+<meta property="og:title" content="Mulalo Netshisaulu | Junior Software Developer">
+<meta property="og:description" content="Web, C# and Azure. Five live projects, BSc Honours in IT, AWS Academy Graduate.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%233d5afe'/%3E%3Ctext x='50' y='66' font-size='52' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3ENM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
-<section class="alt" id="about"><h2>About me</h2><div class="two"><div><p>[Personal introduction: where you are from, what you study and what drives you.]</p><br><p><b>Career goals:</b> [e.g. become a full-stack developer working on secure web applications.]</p></div>
-<div><p><b>Education:</b> BSc Honours in Information Technology, Richfield Graduate Institute of Technology</p><br><p><b>Interests:</b> [web development, cybersecurity, UI design]</p>
-<div class="tags"><span>Problem solving</span><span>Teamwork</span><span>Fast learner</span><span>Attention to detail</span></div></div></div></section>
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="logo" href="#home" aria-label="Home">NM<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a href="#experience">Experience</a><a href="#education">Education</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode"><span class="ic-moon" aria-hidden="true">&#9790;</span><span class="ic-sun" aria-hidden="true">&#9728;</span><span class="lbl">Dark mode</span></button>
+  </div>
+</header>
 
-<section id="skills"><h2>Skills</h2><div class="two"><div class="skills" id="skillList"></div>
-<div><p style="color:var(--muted)">Adjust the percentages in <code>js/main.js</code> to honestly reflect your level. Add or remove skills as you grow.</p><div class="tags" id="skillTags"></div></div></div></section>
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="chip"><i class="dot"></i> Web Development Intern at SQROCK IT Solution &middot; Available immediately</p>
+      <h1>Hi, I'm <em>Mulalo</em>.<br>I build web apps that ship.</h1>
+      <p class="lead">Junior Software Developer in Pretoria with 12 months of full-time experience building CMS modules and responsive websites. I've designed, built and deployed five websites, including a live e-commerce store, and I'm growing into cloud and DevOps.</p>
+      <div class="cta">
+        <a class="btn" href="#projects">View my projects</a>
+        <a class="btn ghost" href="assets/resume.pdf" download>Download CV</a>
+        <a class="btn ghost" href="#contact">Contact me</a>
+      </div>
+      <ul class="facts">
+        <li><b>5</b> sites built &amp; deployed</li>
+        <li><b>12 mo</b> full-time at Heybassh</li>
+        <li><b>AWS</b> Academy Graduate</li>
+      </ul>
+    </div>
+    <div class="hero-card" aria-label="Quick profile">
+      <div class="avatar" id="avatar"><img src="assets/profile.jpg" alt="Portrait of Mulalo Netshisaulu" onerror="this.remove()"><span>NM</span></div>
+      <h2>Npfunzelufuno Mulalo Mutapeli Netshisaulu</h2>
+      <p class="muted">Junior Software Developer | Web, C# and Azure</p>
+      <dl class="mini">
+        <div><dt>Location</dt><dd>Pretoria, South Africa</dd></div>
+        <div><dt>Education</dt><dd>BSc (Honours) in IT</dd></div>
+        <div><dt>Now</dt><dd>Web Dev Intern, SQROCK</dd></div>
+        <div><dt>Studying</dt><dd>MBA (2027), DevOps with Multi Cloud</dd></div>
+      </dl>
+      <div class="social">
+        <a href="https://github.com/BLVCKLIGH" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/npfunzelufuno-mulalo-netshisaulu-510329350" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-<section class="alt" id="projects"><h2>Projects</h2><div class="grid" id="projGrid"></div></section>
+<!-- ABOUT -->
+<section id="about" class="sec">
+  <div class="wrap">
+    <p class="eyebrow">About me</p>
+    <h2>Requirements first, then clean, tested code.</h2>
+    <div class="about-grid">
+      <div>
+        <p>I'm a motivated Junior Software Developer based in Pretoria. My background covers responsive web development, custom CMS module development, debugging, QA compliance, databases and collaborative software engineering. I enjoy solving technical problems, learning new technologies and turning requirements into practical software.</p>
+        <p>After a 12-month Full Stack Developer programme at Heybassh, I joined SQROCK IT Solution as a Web Development Intern, where I deliver every project through GitHub with a live hosted version.</p>
+        <p><b>Next goal:</b> a junior developer role where I can keep growing across web, C# and cloud, with DevOps and multi-cloud training under way.</p>
+      </div>
+      <div class="approach">
+        <h3>How I work</h3>
+        <ul>
+          <li><b>Requirements first.</b> Understand what the software must do before building it.</li>
+          <li><b>Debug and verify.</b> Investigate failures, test changes, confirm behaviour.</li>
+          <li><b>Maintainable.</b> Reusable components, clear structure, coding standards.</li>
+          <li><b>Always learning.</b> Software, cloud and emerging technologies.</li>
+          <li><b>Collaborative.</b> Designers, senior developers and stakeholders.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
 
-<section id="experience"><h2>Education and experience</h2><div class="timeline" id="timeline"></div></section>
+<!-- SKILLS -->
+<section id="skills" class="sec alt">
+  <div class="wrap">
+    <p class="eyebrow">Skills</p>
+    <h2>Tools I work with</h2>
+    <div class="skills">
+      <article class="card"><h3>Languages</h3><ul class="tags"><li>JavaScript</li><li>C#</li><li>Java</li><li>PHP</li><li>C++</li><li>Visual Basic</li><li>SQL</li></ul></article>
+      <article class="card"><h3>Web</h3><ul class="tags"><li>HTML5</li><li>CSS3</li><li>CSS Grid</li><li>Responsive design</li><li>E-commerce</li><li>HubSpot CMS</li><li>HubL</li></ul></article>
+      <article class="card"><h3>Cloud &amp; DevOps</h3><ul class="tags"><li>Azure Static Web Apps</li><li>AWS Academy Cloud Developing</li><li>DevOps with Multi Cloud <small>(in progress)</small></li></ul></article>
+      <article class="card"><h3>Databases</h3><ul class="tags"><li>MySQL</li><li>Microsoft SQL Server</li><li>Database design</li><li>Queries &amp; data management</li></ul></article>
+      <article class="card"><h3>Tools &amp; practices</h3><ul class="tags"><li>Git &amp; GitHub</li><li>Agile</li><li>QA compliance</li><li>Debugging</li><li>Android Studio</li><li>NetBeans</li></ul></article>
+      <article class="card"><h3>Security &amp; networking</h3><ul class="tags"><li>Cybersecurity fundamentals</li><li>Firewall configuration</li><li>Network troubleshooting</li></ul></article>
+    </div>
+  </div>
+</section>
 
-<section class="alt" id="resume"><h2>Resume</h2><p style="margin-bottom:1rem;color:var(--muted)">Put your resume at <code>assets/resume.pdf</code> so these buttons work.</p>
-<div class="cta"><a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener">View resume</a><a class="btn ghost" href="assets/resume.pdf" download>Download PDF</a></div></section>
+<!-- PROJECTS -->
+<section id="projects" class="sec">
+  <div class="wrap">
+    <p class="eyebrow">Projects</p>
+    <h2>Things I've built and shipped</h2>
+    <p class="sub">Every project below is hosted live with its code on GitHub.</p>
+    <div class="projects">
 
-<section id="contact"><h2>Contact</h2><div class="two"><form id="contactForm" novalidate>
-<div class="f"><label for="cn">Name</label><input id="cn" autocomplete="name"><div class="err" data-e="cn"></div></div>
-<div class="f"><label for="ce">Email</label><input id="ce" type="email" autocomplete="email"><div class="err" data-e="ce"></div></div>
-<div class="f"><label for="cs">Subject</label><input id="cs"><div class="err" data-e="cs"></div></div>
-<div class="f"><label for="cm">Message</label><textarea id="cm" rows="5"></textarea><div class="err" data-e="cm"></div></div>
-<button class="btn" type="submit">Send message</button><p class="ok" id="sent" role="status"></p></form>
-<div class="contact-info"><p><b>Email:</b> you@example.com</p><p><b>Phone:</b> +27 00 000 0000 (optional)</p><p><b>Location:</b> Johannesburg, South Africa</p>
-<div class="tags"><span><a href="https://github.com/">GitHub</a></span><span><a href="https://linkedin.com/">LinkedIn</a></span><span><a href="#">Twitter / X</a></span></div></div></div></section>
+      <article class="proj">
+        <div class="thumb t1"><span class="emo" aria-hidden="true">&#129657;</span><img src="assets/projects/blacklight.jpg" alt="Blacklight Factory and Hardware website screenshot" loading="lazy" onerror="this.remove()"></div>
+        <div class="body"><span class="badge">Live e-commerce store</span>
+          <h3>Blacklight Factory and Hardware</h3>
+          <p>Online medical supplies store for clinics and businesses with a categorised catalogue, search, cart and Rand pricing. Includes WhatsApp bulk-order and enquiry flows, SEO titles and meta descriptions, and a .org.za domain.</p>
+          <ul class="tags sm"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>SEO</li></ul>
+          <div class="links"><a class="btn sm" href="https://blacklight.org.za/" target="_blank" rel="noopener">Live site</a><a class="btn sm ghost" href="https://github.com/BLVCKLIGH/Blvcklight" target="_blank" rel="noopener">GitHub</a></div></div>
+      </article>
+
+      <article class="proj">
+        <div class="thumb t2"><span class="emo" aria-hidden="true">&#127828;</span><img src="assets/projects/fork-and-dash.jpg" alt="Fork and Dash food delivery screenshot" loading="lazy" onerror="this.remove()"></div>
+        <div class="body"><span class="badge">Azure Static Web Apps</span>
+          <h3>Fork &amp; Dash, Food Delivery</h3>
+          <p>Food delivery app with restaurant and menu browsing, a cart, an extras pop-up (extra chips, buns, sauces), checkout and a simulated live delivery tracker with ETA, driver details and a moving route map.</p>
+          <ul class="tags sm"><li>JavaScript</li><li>CSS</li><li>localStorage</li><li>SVG</li></ul>
+          <div class="links"><a class="btn sm" href="https://ashy-meadow-0ad66da10.3.azurestaticapps.net/" target="_blank" rel="noopener">Live demo</a><a class="btn sm ghost" href="https://github.com/BLVCKLIGH/Food-delivery" target="_blank" rel="noopener">GitHub</a></div></div>
+      </article>
+
+      <article class="proj">
+        <div class="thumb t3"><span class="emo" aria-hidden="true">&#128221;</span><img src="assets/projects/bubblesheet.jpg" alt="Bubblesheet online exam screenshot" loading="lazy" onerror="this.remove()"></div>
+        <div class="body"><span class="badge">Azure Static Web Apps</span>
+          <h3>Bubblesheet, Online Examination System</h3>
+          <p>Timed multiple-choice exams with randomised questions, flagging, instant scoring and a full answer review.</p>
+          <ul class="tags sm"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+          <div class="links"><a class="btn sm" href="https://jolly-forest-039097810.3.azurestaticapps.net/" target="_blank" rel="noopener">Live demo</a><a class="btn sm ghost" href="https://github.com/BLVCKLIGH/bubblesheet-exam" target="_blank" rel="noopener">GitHub</a></div></div>
+      </article>
+
+      <article class="proj">
+        <div class="thumb t4"><span class="emo" aria-hidden="true">&#128663;</span><img src="assets/projects/laneway.jpg" alt="Laneway Car Hire screenshot" loading="lazy" onerror="this.remove()"></div>
+        <div class="body"><span class="badge">Azure Static Web Apps</span>
+          <h3>Laneway Car Hire</h3>
+          <p>Multi-page car rental website with a fleet listing, branch, date and car-type search, and a booking page.</p>
+          <ul class="tags sm"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="links"><a class="btn sm" href="https://polite-river-0a1c4ed10.6.azurestaticapps.net/" target="_blank" rel="noopener">Live demo</a><a class="btn sm ghost" href="https://github.com/BLVCKLIGH/laneway-car-rental" target="_blank" rel="noopener">GitHub</a></div></div>
+      </article>
+
+      <article class="proj">
+        <div class="thumb t5"><span class="emo" aria-hidden="true">&#127903;</span><img src="assets/projects/turnstile.jpg" alt="Turnstile event ticketing screenshot" loading="lazy" onerror="this.remove()"></div>
+        <div class="body"><span class="badge">Azure Static Web Apps</span>
+          <h3>Turnstile, Event Ticketing</h3>
+          <p>Event search and category browsing across South African cities, with an upcoming events listing.</p>
+          <ul class="tags sm"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="links"><a class="btn sm" href="https://nice-desert-04a8edb10.3.azurestaticapps.net/" target="_blank" rel="noopener">Live demo</a><a class="btn sm ghost" href="https://github.com/BLVCKLIGH/turnstile-events" target="_blank" rel="noopener">GitHub</a></div></div>
+      </article>
+
+      <article class="proj">
+        <div class="thumb t6"><span class="emo" aria-hidden="true">&#9749;</span><img src="assets/projects/jacaranda.jpg" alt="Jacaranda Cafe website screenshot" loading="lazy" onerror="this.remove()"></div>
+        <div class="body"><span class="badge">Azure Static Web Apps</span>
+          <h3>Jacaranda Caf&eacute;</h3>
+          <p>Caf&eacute; website with a menu, pickup order builder, table booking form, gallery and reviews, built with an accessible responsive layout.</p>
+          <ul class="tags sm"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Accessibility</li></ul>
+          <div class="links"><a class="btn sm" href="https://ashy-beach-0674cf010.8.azurestaticapps.net/" target="_blank" rel="noopener">Live demo</a><a class="btn sm ghost" href="https://github.com/BLVCKLIGH/jacaranda-cafe" target="_blank" rel="noopener">GitHub</a></div></div>
+      </article>
+
+      <article class="proj">
+        <div class="thumb t7"><span class="emo" aria-hidden="true">&#129513;</span><img src="assets/projects/puzzle-solver.jpg" alt="Visual Puzzle Solver screenshot" loading="lazy" onerror="this.remove()"></div>
+        <div class="body"><span class="badge">Desktop app</span>
+          <h3>Visual Puzzle Solver</h3>
+          <p>Python/Tkinter app that models a grid puzzle, searches candidate programs by block cost, re-runs each one to verify it, then animates the verified solution. Uses state-based simulation (position, direction, level, switched lights) and nested repeat structures.</p>
+          <ul class="tags sm"><li>Python</li><li>Tkinter</li><li>Search algorithms</li></ul></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="sec alt">
+  <div class="wrap">
+    <p class="eyebrow">Experience</p>
+    <h2>Where I've worked</h2>
+    <ol class="timeline">
+      <li>
+        <span class="when">20 Nov 2026 &ndash; 20 Dec 2026</span>
+        <h3>Web Development Intern <small>SQROCK IT Solution</small></h3>
+        <ul>
+          <li>Building responsive web applications with product listings, search and filtering, carts and validated forms.</li>
+          <li>Delivering each project through GitHub with a live hosted version.</li>
+        </ul>
+        <p class="note">Part of the SQROCK Alpha 2 Internship Program.</p>
+      </li>
+      <li>
+        <span class="when">Sep 2025 &ndash; Sep 2026</span>
+        <h3>Junior Web Developer (Full Stack Developer Trainee) <small>Heybassh</small></h3>
+        <ul>
+          <li>Completed a 12-month Full Stack Developer programme of full-time development work with mentorship.</li>
+          <li>Built and maintained custom CMS modules in HTML, CSS (Grid), JavaScript and HubL, including drag-and-drop editable modules.</li>
+          <li>Delivered responsive, reusable components that met coding standards and QA requirements.</li>
+          <li>Worked with designers and senior developers to turn UI/UX designs into working components, and debugged cross-browser and device issues.</li>
+        </ul>
+        <p class="note">Described at a high level because implementation details may be subject to employer confidentiality.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="sec">
+  <div class="wrap">
+    <p class="eyebrow">Education &amp; certifications</p>
+    <h2>Qualifications</h2>
+    <div class="edu-grid">
+      <ol class="edu-list">
+        <li class="now"><span>In progress</span><b>MBA</b><small>Expected 2027</small></li>
+        <li class="now"><span>In progress</span><b>DevOps with Multi Cloud</b><small>AshokIT &middot; due Jan 2027</small></li>
+        <li><span>Sep 2026</span><b>AWS Academy Graduate: Cloud Developing</b><small>40 hours &middot; <a href="https://credly.com/go/nnF1eC8F" target="_blank" rel="noopener">Verify on Credly</a></small></li>
+        <li><span>2025</span><b>BSc (Honours) in Information Technology</b><small>Richfield Graduate Institute of Technology &middot; NQF 8</small></li>
+        <li><span>2022&ndash;2024</span><b>BSc in Information Technology</b><small>Richfield Graduate Institute of Technology &middot; NQF 7</small></li>
+        <li><span>2021</span><b>System Development, Level 4</b><small>Information Technology</small></li>
+        <li><span>2020</span><b>End-User Computing Certificate</b></li>
+        <li><span>2019</span><b>Grade 12</b><small>Subject statement, National Senior Certificate</small></li>
+      </ol>
+      <div>
+        <h3 class="mini-h">Certificates <small>(ID and student numbers hidden)</small></h3>
+        <div class="certs">
+          <button class="cert" data-full="assets/certs/bsc-honours-information-technology.jpg" data-cap="BSc Honours in Information Technology, Richfield">
+            <img src="assets/certs/bsc-honours-information-technology.jpg" alt="BSc Honours in Information Technology certificate" loading="lazy"><span>BSc Honours (IT)</span></button>
+          <button class="cert" data-full="assets/certs/bsc-information-technology.jpg" data-cap="BSc in Information Technology, Richfield">
+            <img src="assets/certs/bsc-information-technology.jpg" alt="BSc in Information Technology certificate" loading="lazy"><span>BSc (IT)</span></button>
+          <button class="cert" data-full="assets/certs/matric-subject-statement.jpg" data-cap="Grade 12 subject statement (2019)">
+            <img src="assets/certs/matric-subject-statement.jpg" alt="Grade 12 subject statement" loading="lazy"><span>Grade 12</span></button>
+        </div>
+        <p class="note">Tap a certificate to enlarge it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume" class="sec alt">
+  <div class="wrap resume">
+    <div>
+      <p class="eyebrow">Resume</p>
+      <h2>Want the full picture?</h2>
+      <p>My CV covers my experience, projects, education and references on two pages.</p>
+    </div>
+    <div class="cta">
+      <a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener">View resume</a>
+      <a class="btn ghost" href="assets/resume.pdf" download="Mulalo-Netshisaulu-CV.pdf">Download PDF</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="sec">
+  <div class="wrap contact">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Let's work together</h2>
+      <p>I'm available immediately for junior developer roles and internships. Send a message and I'll reply as soon as I can.</p>
+      <ul class="contact-list">
+        <li><b>Email</b> <a href="mailto:nechrendy@gmail.com">nechrendy@gmail.com</a></li>
+        <li><b>Phone</b> <a href="tel:+27645394349">+27 64 539 4349</a></li>
+        <li><b>WhatsApp</b> <a href="https://wa.me/27645394349" target="_blank" rel="noopener">Message me</a></li>
+        <li><b>Location</b> Pretoria, South Africa</li>
+      </ul>
+      <div class="social">
+        <a href="https://github.com/BLVCKLIGH" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/npfunzelufuno-mulalo-netshisaulu-510329350" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <form id="contactForm" class="form" novalidate>
+      <label>Name<input id="cName" autocomplete="name" required><small class="err" data-for="cName"></small></label>
+      <label>Email<input id="cEmail" type="email" autocomplete="email" required><small class="err" data-for="cEmail"></small></label>
+      <label>Subject<input id="cSubject"></label>
+      <label>Message<textarea id="cMsg" rows="5" required></textarea><small class="err" data-for="cMsg"></small></label>
+      <button class="btn" type="submit">Send message</button>
+      <p class="note" id="formNote">This opens your email app with the message filled in.</p>
+    </form>
+  </div>
+</section>
 </main>
-<footer><span>&copy; <span id="yr"></span> [Your Name]. Built with HTML, CSS and JavaScript.</span><nav><a href="#home">Top</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></footer>
-<script src="js/main.js"></script></body></html>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>&copy; <span id="yr">2026</span> Npfunzelufuno Mulalo Mutapeli Netshisaulu. Built with HTML, CSS and JavaScript.</p>
+    <nav aria-label="Footer"><a href="#top">Top</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate preview" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

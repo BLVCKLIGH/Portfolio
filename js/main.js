@@ -1,50 +1,52 @@
-/* ====== EDIT THIS DATA FIRST ====== */
-const SKILLS=[["HTML",90],["CSS",85],["JavaScript",75],["React.js / Next.js",60],["Python",65],["UI/UX Design",70]];
-const OTHER=["Git & GitHub","Responsive design","REST APIs","Figma","SQL basics"];
-const PROJECTS=[
- {t:"Food Delivery System",e:"🍔",d:"Responsive ordering site with cart, filters and checkout validation.",tech:"HTML, CSS, JavaScript",gh:"#",live:"#"},
- {t:"Multi-Vendor Marketplace",e:"🛍️",d:"Marketplace with vendor stores, product pages and a shared cart.",tech:"HTML, CSS, JavaScript",gh:"#",live:"#"},
- {t:"Personal Portfolio",e:"💼",d:"This site: responsive, themeable and form-validated.",tech:"HTML, CSS, JavaScript",gh:"#",live:"#"},
- {t:"[Project 4]",e:"🧩",d:"[Describe the problem it solves and what you learned.]",tech:"[Tech used]",gh:"#",live:"#"}];
-const TIMELINE=[
- {t:"BSc Honours in Information Technology",s:"Richfield Graduate Institute of Technology | [Years]",d:"[Key modules or focus areas.]"},
- {t:"Web Development Intern",s:"Sqrock IT Solutions | [Dates]",d:"[Projects completed and skills gained in Phase 1 and Phase 2.]"},
- {t:"[Certification or workshop]",s:"[Provider] | [Year]",d:"[What you learned.]"}];
-/* ================================== */
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var root=document.documentElement;
 
-const $=(s,r=document)=>r.querySelector(s);
-$("#skillList").innerHTML=SKILLS.map(([n,p])=>`<div class="skill"><div class="row"><span>${n}</span><span>${p}%</span></div><div class="track" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100" aria-label="${n}"><div class="fill" data-w="${p}"></div></div></div>`).join("");
-$("#skillTags").innerHTML=OTHER.map(o=>`<span>${o}</span>`).join("");
-$("#projGrid").innerHTML=PROJECTS.map(p=>`<article class="card"><div class="shot" aria-hidden="true">${p.e}</div><div class="body"><h3>${p.t}</h3><p>${p.d}</p><p><b>Tech:</b> ${p.tech}</p><div class="links"><a href="${p.gh}" target="_blank" rel="noopener">GitHub</a><a href="${p.live}" target="_blank" rel="noopener">Live demo</a></div></div></article>`).join("");
-$("#timeline").innerHTML=TIMELINE.map(x=>`<div><h3>${x.t}</h3><small>${x.s}</small><p style="color:var(--muted)">${x.d}</p></div>`).join("");
-$("#yr").textContent=new Date().getFullYear();
+  /* theme */
+  var tb=$("#themeBtn");
+  function isDark(){var t=root.dataset.theme;return t?t==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches}
+  function sync(){tb.setAttribute("aria-pressed",isDark())}
+  tb.addEventListener("click",function(){var n=isDark()?"light":"dark";root.dataset.theme=n;try{localStorage.setItem("theme",n)}catch(e){}sync()});
+  sync();
 
-/* skill bars animate once when scrolled into view */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.style.width=e.target.dataset.w+"%";io.unobserve(e.target)}}),{threshold:.4});
-document.querySelectorAll(".fill").forEach(b=>io.observe(b));
+  /* mobile menu */
+  var mb=$("#menuBtn"),menu=$("#menu");
+  function closeMenu(){menu.classList.remove("open");mb.setAttribute("aria-expanded","false")}
+  mb.addEventListener("click",function(){var o=menu.classList.toggle("open");mb.setAttribute("aria-expanded",o)});
+  $$("a",menu).forEach(function(a){a.addEventListener("click",closeMenu)});
 
-/* mobile menu */
-$("#menuBtn").onclick=()=>$("#nav").classList.toggle("open");
-$("#nav").onclick=e=>{if(e.target.tagName=="A")$("#nav").classList.remove("open")};
+  /* year */
+  $("#yr").textContent=new Date().getFullYear();
 
-/* theme toggle (remembers choice) */
-function setTheme(t){document.documentElement.dataset.theme=t;$("#theme").textContent=t=="dark"?"Light mode":"Dark mode";try{localStorage.setItem("pf_theme",t)}catch(e){}}
-let saved=null;try{saved=localStorage.getItem("pf_theme")}catch(e){}
-setTheme(saved||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
-$("#theme").onclick=()=>setTheme(document.documentElement.dataset.theme=="dark"?"light":"dark");
+  /* scroll reveal */
+  var items=$$(".card,.proj,.timeline li,.edu-list li,.cert,.approach,.form");
+  items.forEach(function(el){el.classList.add("rv")});
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+    items.forEach(function(el){io.observe(el)});
+  }else{items.forEach(function(el){el.classList.add("in")})}
 
-/* contact form validation (front-end only) */
-$("#contactForm").onsubmit=e=>{
-  e.preventDefault();
-  const v={cn:$("#cn").value.trim(),ce:$("#ce").value.trim(),cs:$("#cs").value.trim(),cm:$("#cm").value.trim()};
-  const err={};
-  if(v.cn.length<2)err.cn="Enter your name.";
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.ce))err.ce="Enter a valid email address.";
-  if(v.cs.length<3)err.cs="Enter a subject.";
-  if(v.cm.length<10)err.cm="Write a message of at least 10 characters.";
-  document.querySelectorAll("[data-e]").forEach(d=>d.textContent=err[d.dataset.e]||"");
-  $("#sent").textContent="";
-  if(Object.keys(err).length)return;
-  $("#sent").textContent="Thanks "+v.cn+", your message is ready to send. Connect a service like Formspree to deliver it.";
-  e.target.reset();
-};
+  /* certificate lightbox */
+  var lb=$("#lightbox"),lbImg=$("#lbImg"),lbCap=$("#lbCap"),last=null;
+  function openLb(b){last=b;lbImg.src=b.dataset.full;lbImg.alt=b.dataset.cap;lbCap.textContent=b.dataset.cap;lb.hidden=false;$("#lbClose").focus();document.body.style.overflow="hidden"}
+  function closeLb(){lb.hidden=true;lbImg.removeAttribute("src");document.body.style.overflow="";if(last)last.focus()}
+  $$(".cert").forEach(function(b){b.addEventListener("click",function(){openLb(b)})});
+  $("#lbClose").addEventListener("click",closeLb);
+  lb.addEventListener("click",function(e){if(e.target===lb)closeLb()});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!lb.hidden)closeLb()});
+
+  /* contact form: validates, then opens the visitor's email app */
+  var f=$("#contactForm"),note=$("#formNote");
+  function err(id,msg){var i=$("#"+id),s=$('.err[data-for="'+id+'"]');i.classList.toggle("invalid",!!msg);if(s)s.textContent=msg||"";return !msg}
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var n=$("#cName").value.trim(),m=$("#cEmail").value.trim(),s=$("#cSubject").value.trim(),t=$("#cMsg").value.trim();
+    var ok=err("cName",n?"":"Please enter your name.");
+    ok=err("cEmail",/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)?"":"Please enter a valid email address.")&&ok;
+    ok=err("cMsg",t.length>=10?"":"Please write a message (at least 10 characters).")&&ok;
+    if(!ok)return;
+    var body="Hi Mulalo,\n\n"+t+"\n\nKind regards,\n"+n+"\n"+m;
+    location.href="mailto:nechrendy@gmail.com?subject="+encodeURIComponent(s||"Portfolio enquiry from "+n)+"&body="+encodeURIComponent(body);
+    note.textContent="Thanks, "+n+"! Your email app should open. If it doesn't, email nechrendy@gmail.com directly.";
+  });
+})();

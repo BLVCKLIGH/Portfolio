@@ -1,8 +1,12 @@
-# Task 4 - Personal Portfolio
+# Mulalo Netshisaulu - Portfolio
 Plain HTML, CSS and JavaScript. Open `index.html` in a browser.
 
-1. Edit the data at the top of `js/main.js` (skills, projects, education/experience).
-2. Replace every [Your Name] / [placeholder] in `index.html` with your real details, and update links to GitHub and LinkedIn.
-3. Add your resume as `assets/resume.pdf`.
-4. Add real project screenshots (replace the emoji tiles in `.shot`) and live demo links.
-The contact form validates on the front end only; connect Formspree or EmailJS to actually send messages.
+- `index.html` - all page content (about, skills, projects, experience, education, contact)
+- `css/style.css` - styling, light and dark themes
+- `js/main.js` - theme toggle, mobile menu, certificate viewer, contact form
+- `assets/resume.pdf` - CV used by the Resume buttons
+- `assets/certs/` - certificate images (ID and student numbers redacted)
+- `assets/projects/` - optional project screenshots (see README.txt there)
+- `assets/profile.jpg` - optional profile photo
+
+Deployed on Azure Static Web Apps from this GitHub repo.
