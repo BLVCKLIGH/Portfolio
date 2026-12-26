@@ -94,6 +94,8 @@ p{margin:0 0 1rem}ul,ol{margin:0;padding:0}.muted{color:var(--muted)}
 .foot{border-top:1px solid var(--line);padding:1.6rem 0;color:var(--muted);font-size:.9rem}.foot-in{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .foot nav{display:flex;gap:1rem}.foot a{color:var(--muted)}
 
+.cert.wide{grid-column:1/-1}.cert.wide img{aspect-ratio:auto;height:auto}
+.lightbox img{max-width:100%;object-fit:contain}
 /* lightbox */
 .lightbox{position:fixed;inset:0;background:#000d;z-index:90;display:grid;place-items:center;padding:1rem}.lightbox[hidden]{display:none}
 .lightbox figure{margin:0;max-height:100%;display:grid;gap:.6rem;justify-items:center}.lightbox img{max-height:84vh;width:auto;border-radius:8px;background:#fff}
